@@ -1,4 +1,5 @@
-## Hi there 👋
+## OIII me chamo Mariana Nunes 👋
+## Estou cursando CC na PUCRS
 
 <!--
 **MarianaNunesSantos/MarianaNunesSantos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
