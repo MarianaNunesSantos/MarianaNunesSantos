@@ -61,7 +61,7 @@ Consiste em um **site de venda online de produtos de beleza**, desenvolvido com 
 
 🔗 [Ver no GitHub](https://github.com/MarianaNunesSantos/BeybyHair)
 
-    </td>
+    
   </tr>
 </table>
 
