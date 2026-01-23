@@ -30,6 +30,7 @@ Meu primeiro contato com programação foi em **Java** e, ao longo da minha form
 
 ### 🌎 Idiomas
 - Inglês: **Intermediário**
+- Espanhol: **Básico**
 
 ---
 
