@@ -12,12 +12,11 @@ Meu primeiro contato com programação foi em **Java** e, ao longo da minha form
 
 ### 🛠️ Tecnologias & Ferramentas
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,javascript,html,css,bootstrap,php,mysql,git,vscode,photoshop" alt="Tech Stack" />
+  <br/>
+  
+</div>
 
 ---
 
@@ -31,6 +30,40 @@ Meu primeiro contato com programação foi em **Java** e, ao longo da minha form
 ### 🌎 Idiomas
 - Inglês: **Intermediário**
 - Espanhol: **Básico**
+
+---
+
+## 🏆 Projeto em Destaque — BeybyHair
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+<table>
+  <tr>
+    <td width="45%" align="center">
+      <img src="https://raw.githubusercontent.com/MarianaNunesSantos/BeybyHair/main/App/View/img/logo-circulo-rosa.png" width="300"/>
+    </td>
+    <td width="55%">
+
+### 💇‍♀️ BeybyHair — E-commerce de Produtos de Beleza
+
+O **BeybyHair** é um projeto de **desenvolvimento web** criado como trabalho acadêmico.  
+Consiste em um **site de venda online de produtos de beleza**, desenvolvido com **HTML, CSS, JavaScript e PHP**, integrado a um **banco de dados MySQL**.
+
+**Funcionalidades:**
+- 🧾 Cadastro e gerenciamento de produtos  
+- 👤 Cadastro de usuários  
+- 🛒 Simulação de compras  
+- 📱 Interface responsiva  
+
+🔗 [Ver no GitHub](https://github.com/MarianaNunesSantos/BeybyHair)
+
+    </td>
+  </tr>
+</table>
 
 ---
 
