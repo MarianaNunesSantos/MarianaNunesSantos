@@ -44,7 +44,7 @@ Meu primeiro contato com programação foi em **Java** e, ao longo da minha form
 <table>
   <tr>
     <td width="45%" align="center">
-      <img src="https://raw.githubusercontent.com/MarianaNunesSantos/BeybyHair/App/view/img/logo-circulo-rosa.png" width="300"/>
+      <img src="https://raw.githubusercontent.com/MarianaNunesSantos/BeybyHair/main/App/view/img/logo-circulo-rosa.png" width="300"/>
     </td>
     <td width="55%">
 
