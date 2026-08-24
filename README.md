@@ -60,6 +60,7 @@ Consiste em um **site de venda online de produtos de beleza**, desenvolvido com 
 - 📱 Interface responsiva  
 
 🔗 [Ver no GitHub](https://github.com/MarianaNunesSantos/BeybyHair)
+🔗 [Acessar o site](https://beybyhair.onrender.com)
 
     
   </tr>
