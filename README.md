@@ -13,7 +13,7 @@ Meu primeiro contato com programação foi em **Java** e, ao longo da minha form
 ### 🛠️ Tecnologias & Ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,javascript,html,css,bootstrap,php,mysql,github,vscode,photoshop" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,javascript,html,css,bootstrap,php,mysql,github,vscode,photoshop,c,python,figma" alt="Tech Stack" />
   <br/>
   
 </div>
